@@ -2,8 +2,8 @@ import './globals.css';
 import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
-  title: 'Ahmed Achtatar - Software, AI & Data',
-  description: 'Ahmed Achtatar is a software, AI, and data professional building practical web and AI-enabled solutions.',
+  title: 'Ahmed Achtatar — Software, AI & Data',
+  description: 'Ahmed Achtatar builds useful software, AI-enabled products, and data-driven systems.',
 };
 
 export default function RootLayout({ children }) {
